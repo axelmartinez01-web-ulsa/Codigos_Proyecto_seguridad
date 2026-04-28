@@ -1,0 +1,1 @@
+/* Logo institucional ULSA para uso en el frontend */
